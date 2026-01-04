@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emile Janssens 1GDM1 Week 5 ontwerpdocumentatie Lost in tra(i)nslation</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: hsl(245, 100%, 22%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        .page-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 5px;
+            margin-top: 0;
+            font-family: 'Arial Black', Gadget, sans-serif;
+            color: rgb(255, 255, 255);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            margin-top: 5px;
+            font-family: 'Arial Black', Gadget, sans-serif;
+            font-size: 3rem;
+            color: rgb(255, 255, 255);
+        }
+
+        h3 {
+            margin-bottom: 40px;
+            margin-top: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(255, 255, 255);
+        }
+        
+        h4 {
+            margin-bottom: 15px;
+            margin-top: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .text-columns {
+            display: flex;
+            gap: 60px;
+            margin-bottom: 50px;
+        }
+
+        .text-block {
+            max-width: 700px;
+        }
+
+        .white-box {
+            width: 100%;
+            min-height: 600px; 
+            background-color: #0400d3;
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            color: #ffffff;
+            box-sizing: border-box;
+        }
+
+        .white-box h1 {
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+
+        .photo-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: flex-start;
+        }
+
+        .photo-container img {
+            width: 250px; 
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        }
+
+        .weeks-small {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+        }
+
+        .week-small {
+            background-color: #ff6600;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .week-small:hover {
+            background-color: rgb(255, 171, 75);
+            color: rgb(255, 255, 255);
+            transform: translateY(-3px);
+        }
+        
+        .white-box h1 {
+            color: #ffffff;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        
+        .white-box h2 {
+            color: #ffffff;
+            margin-top: 5px;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        .photo-container img {
+            width: 500px;             
+            max-width: 100%;
+            align-items: center;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+            cursor: zoom-in;
+            transition: 
+             transform 0.25s ease,
+             box-shadow 0.25s ease;
+        }
+
+        .photo-container img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        #lightbox {
+            display: none; 
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.75); 
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        #lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            position: relative;
+            text-align: center;
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 12px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+        }
+
+        footer {
+            padding: 12px 0;
+            text-align: center;
+            border-top: 2px solid #ffffff;
+            font-size: 0.85em;
+            margin-top: 40px;
+        }
+        
+    </style>
+
+    <script>
+        function openLightbox(img) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxTitle = document.getElementById('lightbox-title');
+
+            lightboxImg.src = img.src;
+            lightboxTitle.textContent = img.previousElementSibling.textContent;
+
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+</head>
+
+<body>
+    <div class="page-container">
+
+        <h1>ONTWERPDOCUMENTATIE</h1>
+        <h2>WEEK 5</h2>
+        <h3>Emile Janssens 1GDM1</h3>
+
+        <div class="text-columns">
+            <div class="text-block">
+                <h4>Wat heb ik deze week gedaan</h4>
+                <h4>
+                Deze week heb ik de stationsborden verder uitgewerkt en afgewerkt in Figma.
+                Toen ik mijn vorige ontwerp de dag nadien opnieuw bekeek, merkte ik dat ik er niet 
+                meer tevreden over was. Het ontwerp oogde voor mij te sober en miste visuele samenhang. 
+                Daarom heb ik beslist om het bord opnieuw aan te passen.
+                Ik heb meer kleur toegevoegd en extra aandacht besteed aan duidelijkheid en structuur, 
+                zodat de informatie sneller en gemakkelijker te begrijpen is voor de gebruiker. Door deze aanpassingen 
+                zijn de schermen niet alleen functioneler geworden, maar ogen ze ook visueel aantrekkelijker.
+                Ik ben n u veel trotser op het resultaat. Ik heb de borden nu ook laten testen door mijn familie en ze vinden het
+                overzichterlijker en leuker om naar te kijken. De QR code op het bord vonden ze ook een handige toevoeging.
+                </h4>
+            </div>
+        </div>
+
+        <div class="weeks-small" style="margin-bottom: 20px;">
+            <a class="week-small" href="Index.html">Home</a>
+        </div>
+
+      <div class="white-box">
+    <h1>Week 5</h1>
+    <h2>Stationsborden uitegwerkt in Figma</h2>
+
+     <div class="photo-container">
+
+        <div class="photo-item">
+            <h4>Hoofdscherm</h4>
+            <img src="Beelden/Week4/Scherm­afbeelding 2026-01-01 om 16.54.31.png" alt="Hoofdscherm" onclick="openLightbox(this)">
+        </div>
+
+        <div class="photo-item">
+            <h4>Perronscherm</h4>
+            <img src="Beelden/Week4/Scherm­afbeelding 2026-01-01 om 16.54.40.png" alt="perronscherm" onclick="openLightbox(this)">
+        </div>
+
+        <div class="photo-item">
+            <h4>Wagonschermen</h4>
+            <img src="Beelden/Week4/Scherm­afbeelding 2026-01-03 om 17.55.56.png" alt="Wagonscherm optijd" onclick="openLightbox(this)">
+            <img src="Beelden/Week4/Scherm­afbeelding 2026-01-03 om 17.56.07.png" alt="Wagonscherm Vertraging" onclick="openLightbox(this)">
+        </div>
+      </div>
+    </div>
+
+        <div class="weeks-small">
+            <a class="week-small" href="Index.html">Home</a>
+            <a class="week-small" href="Week1.html">Week 1</a>
+            <a class="week-small" href="Week2.html">Week 2</a>
+            <a class="week-small" href="Week3.html">Week 3</a>
+            <a class="week-small" href="Week4.html">Week 4</a>
+            <a class="week-small" href="Week6.html">Week 6</a>
+            <a class="week-small" href="Week7.html">Week 7</a>
+            <a class="week-small" href="Week8.html">Week 8</a>
+            <a class="week-small" href="Week9.html">Week 9</a>
+        </div>
+    </div>
+
+    <div id="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeLightbox()">✕</span>
+            <h4 id="lightbox-title"></h4>
+            <img id="lightbox-img" src="">
+        </div>
+    </div>
+
+    <footer>
+        <p>Github link - <a href="#" style="color:white;">(jouw link hier)</a></p>
+    </footer>
+</body>
+</html>

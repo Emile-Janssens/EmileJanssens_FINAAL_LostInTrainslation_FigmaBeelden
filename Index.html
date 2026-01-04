@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emile Janssens 1GDM1 Lost in tra(i)nslation Ontwerpdocumentatie</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color:hsl(245, 100%, 22%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        .page-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 5px;
+            margin-top: 10px;
+            font-family: 'Arial Black', Gadget, sans-serif;
+        }
+        
+        h1, h2 {
+            text-align: left;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            margin-top: 5px;
+            font-family: 'Arial Black', Gadget, sans-serif;
+            font-size: 3rem;
+        }
+
+        h3 {
+            margin-bottom: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h4 {
+            margin-bottom: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .text-columns {
+            display: flex;
+            gap: 60px; 
+            margin-bottom: 80px; 
+        }
+
+        .text-block {
+            flex: 1;
+        }
+
+        .weeks {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            justify-items: center;
+            margin-bottom: 50px;
+        }
+
+        .week {
+            width: 100%;
+            height: 200px;
+            background-color: #ff6600;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 23px;
+            font-weight: bold;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .week:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.35);
+            background-color: rgb(255, 171, 75);
+        }
+
+       .download-btn {
+            position: absolute;
+            top: 10px;              
+            right: 10px;              
+            z-index: 1000;
+            display: inline-block;
+            padding: 14px 20px;
+            background-color: #0400d3;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: 
+               background-color 0.2s ease,
+               transform 0.2s ease,
+               box-shadow 0.2s ease;
+        }
+
+       .download-btn:hover {
+            background-color: rgb(130, 130, 255);
+            color: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+        }
+        
+        @media (max-width: 600px) {
+        .download-fixed {
+        display: none;
+            }
+        }
+        
+        footer {
+            padding: 8px 0;
+            text-align: center;
+            border-top: 2px solid #ffffff;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-container">
+        <h1>LOST IN TRA(I)NSLATION</h1>
+        <h2>ONTWERPDOCUMENTATIE</h2>
+        <h3>Emile Janssens 1GDM1</h3>
+
+        <div class="text-columns">
+            <div class="text-block">
+                <h4>Opdracht</h4>
+                <p>
+                    In deze opdracht moesten we treinschermen ontwerpen die op een correcte en duidelijke manier zijn opgebouwd.
+                    We moesten rekening houden met de gebruikerservaring en de visuele hiërarchie van de informatie op het 
+                    scherm. Het doel was om een ontwerp te maken dat niet alleen functioneel is maar we moseten er ook voor 
+                    zorgen dat we de borden in meerdere talen functioneel maakten.
+                </p>
+            </div>
+            
+            <a href="PdfSite/JanssensEmile1GDM1_FigmaSchermen.pdf" 
+               download="" 
+               class="download-btn">
+               Download PDF Figmaschermen
+            </a>
+
+        </div>
+
+        <div class="weeks">
+            <a class="week" href="Week1.html">Week 1</a>
+            <a class="week" href="Week2.html">Week 2</a>
+            <a class="week" href="Week3.html">Week 3</a>
+            <a class="week" href="Week4.html">Week 4</a>
+            <a class="week" href="Week5.html">Week 5</a>
+            <a class="week" href="Week6.html">Week 6</a>
+            <a class="week" href="Week7.html">Week 7</a>
+            <a class="week" href="Week8.html">Week 8</a>
+            <a class="week" href="Week9.html">Week 9</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Github link - <a href="#" style="color:white;">(jouw link hier)</a></p>
+    </footer>
+</body>
+</html>
